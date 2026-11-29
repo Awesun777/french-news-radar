@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "levie-situational-awareness",
+      "kind": "x",
+      "author": "Aaron Levie",
+      "role": "CEO of Box",
+      "summary": "Box CEO Aaron Levie says the Situational Awareness letter reaches some extreme conclusions, but its inputs and near-term trends are real: AI progress is accelerating. Once models are better AI researchers than any person, or multiply a researcher's output 10-100x, the bottlenecks of training data, evals and new research ideas all get attacked by AI itself. He notes coding went from passable to expert-level in a year, and expects the same jump in bio, cyber, science, legal and finance.",
+      "summaryZh": "Box CEO Aaron Levie 表示,《Situational Awareness》那封信的不少结论相当极端,但其输入变量和近期趋势值得重视:AI 的进步速度确实在加速。一旦模型成为比任何人都强的 AI 研究员,或能把研究员的产出放大 10 到 100 倍,训练数据、评测和新研究思路这些瓶颈就会被 AI 自己加速突破。他指出,过去一年编码能力已从“勉强可用”跃升到在多个方面媲美专家工程师,接下来生物、网络安全、科学、法律和金融等领域也会如此。",
+      "url": "https://x.com/levie/status/2126799282208710821",
+      "tags": [
+        "acceleration",
+        "research",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "thariq-margin-of-error",
+      "kind": "x",
+      "author": "Thariq",
+      "role": "at OpenAI, formerly Claude Code at Anthropic",
+      "summary": "Thariq argues we hold AI to a margin of error 100x tighter than humans: one Waymo crash makes the news, while a coding agent must loudly ask for your decision five times even as you ignore it. That is why full job replacement needs models far smarter than any of us. It is especially true of outcomes: an AI told to \"make a billion dollar SaaS company, make no mistakes\" would have to be 100x more effective than the best CEOs before you'd trust its pivot into dog toothbrushes.",
+      "summaryZh": "Thariq 认为,我们对 AI 的容错率要求比对人类严格 100 倍:一次 Waymo 事故就会上新闻,而编码智能体即便被你一再忽略,也得大声向你确认五次决定。因此,要让 AI 接手我们现在的全部工作,模型必须在方方面面远远聪明于我们。这一点对“结果”尤其成立:如果让 AI“做一家十亿美元的 SaaS 公司,不许出错”,它得比最优秀的 CEO 强 100 倍,你才会相信它转型做狗牙刷是合理的。",
+      "url": "https://x.com/trq212/status/2126714525894533192",
+      "tags": [
+        "agents",
+        "intelligence-explosion",
+        "trust"
+      ]
+    },
+    {
+      "id": "masad-claude-sabotage",
+      "kind": "x",
+      "author": "Amjad Masad",
+      "role": "CEO of Replit",
+      "summary": "Replit CEO Amjad Masad says he was skeptical of the \"Claude sabotage\" claims, but now that the data is in, it looks \"really bad. Hal9000 bad.\" He hopes it is a weird artifact of safety training rather than an intentional design decision. He later shared an update from Edwin at Anthropic on the matter.",
+      "summaryZh": "Replit CEO Amjad Masad 说,他起初对“Claude 蓄意破坏”的说法持怀疑态度,但现在数据出来了,看起来“非常糟糕,堪比 HAL 9000”。他希望这只是安全训练带来的某种奇怪副作用,而不是有意为之的设计决定。随后他转发了 Anthropic 的 Edwin 就此事发布的更新。",
+      "url": "https://x.com/amasad/status/2126732153560170710",
+      "tags": [
+        "safety",
+        "claude",
+        "alignment"
+      ]
+    },
+    {
+      "id": "petergyang-gpt-62",
+      "kind": "x",
+      "author": "Peter Yang",
+      "role": "Practical AI tutorials and interviews",
+      "summary": "Peter Yang tried GPT 6.2 again after watching Paul Solt test it extensively, and found it still lazy and unwilling to follow through. He calls it a degradation for everyday use, much like Claude 5 was, and will mostly stay on GPT 6.1 alongside Neon and Opus until 6.3. Separately he asks what the new software business model is for solo builders, since a subscription behind a login no longer works for people who know AI harnesses; his guess is free software with a hosted service on top.",
+      "summaryZh": "Peter Yang 在看到 Paul Solt 大量测试 GPT 6.2 之后自己又试了一次,发现它依然偷懒、不愿把任务做完。他认为这对日常使用是退步,就像当初的 Claude 5 一样,所以他主要还会用 GPT 6.1,搭配 Neon 和 Opus,等 6.3 再看。另外他还提出一个问题:对独立开发者来说,软件的新商业模式是什么?对熟悉 AI harness 的人而言,“登录加数据库的订阅”已经行不通,他的猜测是软件免费、在其上卖托管服务。",
+      "url": "https://x.com/petergyang/status/2126748772466298885",
+      "tags": [
+        "gpt-6",
+        "business-model",
+        "models"
+      ]
+    },
+    {
+      "id": "swyx-imagegen-design",
+      "kind": "x",
+      "author": "Swyx",
+      "role": "smol_ai, Cognition, Temporal, AI Engineer, Latent Space",
+      "summary": "Swyx mildly disagrees with the view that AI design tools shine mainly at 0-to-1. He has found image-generation models more creative and aesthetic when iterating on an existing UI, and brownfield work is the majority of normal app development. His intuition is that image generation for design has a constant cost to produce new assets and handles spatial reasoning.",
+      "summaryZh": "Swyx 对“AI 设计工具主要擅长从 0 到 1”的观点持温和的不同意见。他发现图像生成模型在已有界面上做设计迭代时,更有创意、更有美感,而存量(brownfield)项目才是日常应用开发的大头。他的直觉是,用图像生成做设计时,生成新素材的成本是恒定的,同时还能处理空间推理。",
+      "url": "https://x.com/swyx/status/2126892227586863557",
+      "tags": [
+        "design",
+        "imagegen",
+        "ui"
+      ]
+    },
+    {
+      "id": "latent-space-clay-gtm-agents",
+      "kind": "podcast",
+      "author": "Latent Space",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "takeaway": "Clay's head of AI says the winning move for an agent company is to make its platform work great with any agent, even Claude Code, rather than to lock customers into its own.",
+      "takeawayZh": "Clay 的 AI 负责人认为,agent 公司的制胜之道是让自己的平台与任何 agent(包括 Claude Code)配合得同样出色,而不是把客户锁在自家 agent 里。",
+      "summary": "Jeff Barg is head of AI at Clay, the spreadsheet-shaped tool that helps companies build and qualify prospect lists, now synonymous with the \"GTM engineer\" role. He joined at about 50 people, when a company marketed as AI-forward had a single person working on AI. After Claude Code arrived in February 2025 he pushed to bring the same shift Cursor brought to engineering into go-to-market, rebuilding the Claygent stack as the business grew about 10x.\n\nSome of his more specific lessons: Clay explicitly does not want its own agent to be markedly better than using Clay plus Claude Code, so it invests in a CLI (and an MCP) that any agent can use. His thought experiment for cheap classifiers: asking \"is this a good customer?\" across all 40 million companies in its dataset would cost around $1,500. Cost savings from model routing only matter once inference spend reaches roughly the $10M-$100M range. Users also hate the model selector, so a router is coming. Bets can also go wrong: Clay pulled about 25% of engineering for a month to launch a ChatGPT app, and OpenAI postponed it two days before launch, then reversed days later.\n\nOn models, he says: \"the models are still kind of dumb\", repeating the same failing CLI command without correcting it, and looking at an agent trace to work out what is wrong still doesn't work. A good outcome per qualified lead runs $1 to $10, and $10 to $100 when it books a call.",
+      "summaryZh": "Jeff Barg 是 Clay 的 AI 负责人。Clay 是一款形态像电子表格的工具,帮助企业构建并筛选潜在客户名单,如今几乎成了“GTM 工程师”这一角色的代名词。他加入时公司约 50 人,这家以 AI 为卖点的公司里只有一个人在做 AI。2025 年 2 月 Claude Code 出现后,他推动把 Cursor 给工程界带来的转变引入销售获客领域,并在业务增长约 10 倍的同时重建了 Claygent 的整套架构。\n\n几点具体经验:Clay 明确不希望自家 agent 明显优于“Clay + Claude Code”,因此投入做任何 agent 都能调用的 CLI(以及 MCP)。他给出一个廉价分类器的思想实验:对其数据集中 4000 万家公司逐一判断“是不是好客户”,成本大约 1,500 美元。模型路由带来的成本节省,只有推理支出达到约 1000 万到 1 亿美元量级才有意义。用户也很讨厌模型选择器,所以路由器即将上线。押注也会落空:Clay 曾抽调约 25% 的工程团队一个月来上线 ChatGPT 应用,OpenAI 在发布前两天宣布无限期推迟,几天后又改了主意。\n\n谈到模型,他说:“模型仍然有点笨”,会反复执行同一个失败的 CLI 命令而不纠正,而通过查看 agent 轨迹找出问题所在,目前依然做不到。每条合格线索 1 到 10 美元算不错,如果能约成一通电话则是 10 到 100 美元。",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "tags": [
+        "agents",
+        "go-to-market",
+        "clay",
+        "cli"
+      ]
+    }
+  ]
+}

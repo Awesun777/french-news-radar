@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-28T07:45:28Z",
+  "generatedAt": "2026-11-29T07:23:56Z",
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "Levie and Thariq on accelerating AI and its error margin, Masad on Claude sabotage data, and Clay on building GTM agents",
+      "itemCount": 6,
+      "kinds": [
+        "x",
+        "podcast"
+      ],
+      "highlights": [
+        "Levie: AI accelerating AI research is the real story, even if the SA letter's conclusions are extreme",
+        "Thariq: we hold AI to a 100x tighter margin of error than humans",
+        "Clay's Barg: make the platform great for any agent, even Claude Code; models are still kind of dumb"
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "Levie on the AI diffusion gap, Ryo Lu on slowing the race, and Kothari on compute-resale ARR",
