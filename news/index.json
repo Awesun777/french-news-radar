@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-11-30T06:08:11Z",
+  "generatedAt": "2026-12-01T06:06:26Z",
   "digests": [
+    {
+      "date": "2026-12-01",
+      "title": "Quiet day: no verified past-24h items found (WebFetch still blocked, day 6)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-11-30",
       "title": "Quiet day: WebFetch still blocked for news hosts (day 5)",
