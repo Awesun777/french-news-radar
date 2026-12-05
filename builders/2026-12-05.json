@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "levie-agent-native-companies",
+      "kind": "x",
+      "author": "Aaron Levie",
+      "role": "CEO, Box",
+      "summary": "Companies built from scratch around agents have a major leg up on traditional enterprises in knowledge work — software, IT, consulting, design, trading. Levie says it lets 10-person companies act like 100-person ones, and eventually 1,000-person companies output like 10,000. Expect new startups and adjacent players to enter categories as AI widens their ambitions.",
+      "summaryZh": "在软件、IT、咨询、设计、交易等知识型行业，今天从零开始、以智能体为核心搭建的公司，相比传统企业占据明显优势。Levie 认为，这会让 10 人公司发挥出 100 人公司的产出，1000 人公司最终产出相当于 10000 人公司。各行业将涌现从零起步的新创公司，相邻领域的玩家也会因 AI 放大野心而跨界进入。",
+      "url": "https://x.com/levie/status/2129092696388354389",
+      "tags": [
+        "agents",
+        "enterprise",
+        "startups"
+      ]
+    },
+    {
+      "id": "garrytan-agentmaxxing-80m",
+      "kind": "x",
+      "author": "Garry Tan",
+      "role": "President & CEO, Y Combinator",
+      "summary": "Garry Tan points to a company that went from zero to an $80M annualized run rate in 7 months with just 3 cofounders and a fleet of agents. His read: a new era of scale through \"agentmaxxing\" has arrived.",
+      "summaryZh": "Garry Tan 提到一家公司：仅 3 位联合创始人加上一批智能体，7 个月内从零做到 8000 万美元年化收入。他的判断是：靠“agentmaxxing”实现规模化的新时代已经到来。",
+      "url": "https://x.com/garrytan/status/2128996104624832709",
+      "tags": [
+        "agents",
+        "startups",
+        "growth"
+      ]
+    },
+    {
+      "id": "petergyang-cloud-threads",
+      "kind": "x",
+      "author": "Peter Yang",
+      "role": "Practical AI tutorials and interviews for busy people",
+      "summary": "Yang admits he doesn't get the hype around cloud threads for everyday knowledge work. They can't use his main browser or computer, so sites needing sign-in are a struggle, and he doesn't want to upload multiple GB of video just to edit it. He concedes they make sense for coding, and asks what he's missing.",
+      "summaryZh": "Peter Yang 坦言不理解“云端线程”在日常知识工作中的热度：它们无法使用他的主浏览器和电脑，需要登录的网站很难处理；做视频和内容编辑时，他也不想为了剪辑上传好几个 GB 的文件。他承认云端线程很适合写代码，并问自己是否漏掉了什么。",
+      "url": "https://x.com/petergyang/status/2128900038587998660",
+      "tags": [
+        "agents",
+        "workflow",
+        "cloud"
+      ]
+    },
+    {
+      "id": "shipper-jason-fried-basecamp",
+      "kind": "x",
+      "author": "Dan Shipper",
+      "role": "CEO, Every",
+      "summary": "Shipper asked Basecamp's Jason Fried what SaaS looks like when anyone can vibe-code a rough version over a weekend. Fried's team is rebuilding HEY as six native apps in about 10 weeks, but he argues the \"SaaSpocalypse\" is too broad a term: group software is far harder to replace than a tool you build for yourself. Agents are also so prolific in Basecamp that they drown out humans in the activity view — \"two species working together.\"",
+      "summaryZh": "Shipper 向 Basecamp 的 Jason Fried 提问：当任何人都能在周末凭感觉写出粗糙版本时，SaaS 的未来是什么？Fried 的团队正用约 10 周同时重做 HEY 的六个原生应用，但他认为“SaaS 末日”说得太笼统：为 60 人团队服务的群体软件，远比自己用的工具难替代。此外，智能体在 Basecamp 里产出太快，甚至淹没了人类的动态——“就像两个物种在同一空间里协作”。",
+      "url": "https://x.com/danshipper/status/2128905274945872095",
+      "tags": [
+        "saas",
+        "agents",
+        "basecamp"
+      ]
+    },
+    {
+      "id": "nikunj-time-over-diligence",
+      "kind": "x",
+      "author": "Nikunj Kothari",
+      "role": "Partner, FPV Ventures",
+      "summary": "All four of Kothari's lead investments in two years took serious miles: a 3-hour walk, a 2-hour drive to see the product, an overnight flight to a founder's house, a 90-minute argument on a waterfront. You can speed up diligence, he says, but not the feeling — the best partnerships are forged over time, and he'll only invest if he wants to spend time with the founders.",
+      "summaryZh": "Kothari 过去两年的四笔领投都花了大量时间与路程：3 小时散步、2 小时驾车去体验产品、坐夜航飞去创始人家里、在海边争论 90 分钟。他说，尽职调查和市场研究可以加速，但“那种感觉”不能——最好的合作要靠时间培养，而且只有真心想和创始人共处，他才会投资。",
+      "url": "https://x.com/nikunj/status/2129012237709004931",
+      "tags": [
+        "venture",
+        "founders",
+        "investing"
+      ]
+    },
+    {
+      "id": "latent-space-ode",
+      "kind": "podcast",
+      "author": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "takeaway": "Ode bets that the bottleneck for AI isn't models but elite engineers embedded inside real businesses — and that over-delivering on measurable P&L impact is the whole growth engine.",
+      "takeawayZh": "Ode 押注的是：AI 落地的瓶颈不在模型，而在能深入真实企业内部的顶尖工程师；而对可衡量的利润表影响“超额交付”，就是全部增长引擎。",
+      "summary": "Ode, a ~100-person services firm backed by Anthropic with $1.5B raised, started as Fractional after its founders — LiveRamp alumni — kept hitting walls with product ideas. Horizontal tools risked being eaten by the labs; vertical ones, like healthcare, meant fighting incumbents with decades of data. Datavant founder Travis May's advice was blunt: the biggest AI opportunity is trapped inside the incumbents, who can't build elite applied-AI teams. So Ode built that team for them.\n\nThe insight: models don't create change inside businesses; delivery does. \"Really good engineering and extremely good talent were going to be some of the bottleneck for absorption of this technology into the economy.\" They worked two and a half years in obscurity, then got pulled through private equity portfolios by word of mouth after one CEO-level project got talked about in a boardroom.\n\nThe method is \"over-delivery\" against the letter of the SOW. One predecessor, a 30-person team, handed over source code as Microsoft Word documents; Ode's two or three people out-delivered them in months. They aim at the P&L, not uptime or accuracy, and price accordingly — higher fees, outcome-based deals, even equity. Scope almost always shifts six to eight weeks in, once the real opportunity shows up, and clients often ask to triple the engagement.\n\nThe limit is people. Pods are two to five engineers, growth is roughly 6x a year, and new hires only get good by working next to experts. Their view on automating the job: the hardest part is acquiring implicit domain knowledge nobody wrote down. \"AI engineer will be the last job — this is the job to automate the other jobs.\"",
+      "summaryZh": "Ode 是一家约百人的服务型公司，获 Anthropic 支持，融资 15 亿美元，前身是 Fractional。几位创始人来自 LiveRamp，早期做产品想法屡屡碰壁：通用工具怕被大模型厂商吞掉，垂直领域（如医疗）又要对抗拥有数十年数据的老牌企业。Datavant 创始人 Travis May 直言：最大的 AI 机会被困在老牌企业内部，而它们没法自建顶尖的应用 AI 团队。于是 Ode 替它们把这支队伍建起来。\n\n核心洞察是：模型本身不会改变企业，交付才会。“非常优秀的工程师和人才，将成为 AI 融入经济的瓶颈之一。”他们默默干了两年半，直到一个 CEO 级项目在董事会上被谈起，私募基金投资人闻讯而来，靠口碑在整个投资组合里铺开。\n\n方法是超越合同条款的“超额交付”。前一家服务商派了 30 多人，最后把源代码以 Word 文档交付；Ode 只用两三个人、几个月就远远超过对方。他们瞄准利润表而非可用率或准确率，并据此定价——更高的费用、按结果付费，甚至持股。项目通常在六到八周后因发现真正机会而改变范围，客户常要求把项目规模扩大三倍。\n\n限制在于人。每个小队两到五名工程师，每年约 6 倍增长，新人只有跟着高手干活才能变强。至于这份工作能否自动化：最难的是获取没人写下来的隐性领域知识。“AI 工程师会是最后一份工作——这是用来自动化其他工作的工作。”",
+      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "tags": [
+        "services",
+        "forward-deployed",
+        "anthropic",
+        "private-equity"
+      ]
+    }
+  ]
+}
