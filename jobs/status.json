@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2026-12-04T11:54:09Z",
-  "outcome": "error",
-  "newCount": 1,
-  "detail": "run failed (exit 1) \u2014 see ~/Library/Logs/news-radar-digest.log",
-  "dayFile": "2026-12-01",
+  "lastRunAt": "2026-12-05T12:33:09Z",
+  "outcome": "new-postings",
+  "newCount": 4,
+  "detail": "4 new postings (Mizuho americas, Scotiabank); partial run: Workday capped at first 40 rows (Cloudflare 429), Citi/Barclays unreachable",
+  "dayFile": "2026-12-05",
   "companies": {
     "Deutsche Bank": "unreachable",
     "Barclays": "unreachable",
@@ -14,7 +14,7 @@
     "Bda partners": "unreachable",
     "Houlihan Lokey": "ok",
     "Ubs": "unreachable",
-    "Scotiabank": "unreachable",
+    "Scotiabank": "ok",
     "BNPP": "unreachable",
     "Nomura": "ok",
     "Mizuho americas": "ok",

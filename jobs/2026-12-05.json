@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T12:33:09Z",
+  "items": [
+    {
+      "id": "mizuho-americas-1",
+      "company": "Mizuho americas",
+      "title": "Investment & Corporate Banking - Corporate Credit Structuring Associate",
+      "url": "https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Corporate-Credit-Structuring-Associate_R7595",
+      "location": "New York, NY (1271 AOA/6th Ave)",
+      "matchedRoles": [
+        "associate"
+      ]
+    },
+    {
+      "id": "mizuho-americas-2",
+      "company": "Mizuho americas",
+      "title": "Investment & Corporate Banking - Latin America DCM Analyst",
+      "url": "https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/New-York-NY-1271-AOA6th-Ave/Investment---Corporate-Banking---Latin-America-DCM-Analyst_R7596",
+      "location": "New York, NY (1271 AOA/6th Ave)",
+      "matchedRoles": [
+        "analyst"
+      ]
+    },
+    {
+      "id": "scotiabank-1",
+      "company": "Scotiabank",
+      "title": "Associate Director",
+      "url": "https://jobs.scotiabank.com/job/New-York-City-Associate-Director-NY-10281/608641117/",
+      "matchedRoles": [
+        "Associate"
+      ]
+    },
+    {
+      "id": "scotiabank-2",
+      "company": "Scotiabank",
+      "title": "Analyst/Associate, Electronic Execution Services (EES)",
+      "url": "https://jobs.scotiabank.com/job/New-York-City-AnalystAssociate%2C-Electronic-Execution-Services-%28EES%29-NY-10281/608286617/",
+      "matchedRoles": [
+        "Analyst",
+        "Associate"
+      ]
+    }
+  ]
+}
