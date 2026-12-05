@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-05T12:33:09Z",
+  "lastRunAt": "2026-12-05T12:33:38Z",
   "outcome": "new-postings",
   "newCount": 4,
   "detail": "4 new postings (Mizuho americas, Scotiabank); partial run: Workday capped at first 40 rows (Cloudflare 429), Citi/Barclays unreachable",
