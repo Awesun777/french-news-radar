@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "id": "anthropic-openai-joint-crypto-statement",
+      "category": "general",
+      "title": "Anthropic and OpenAI issue joint statement on cryptographic weaknesses found in model testing",
+      "summary": "Anthropic and OpenAI say their researchers independently found weaknesses in some of the math underlying internet cryptography while testing unreleased models, reported the findings to the US government, and are accelerating their own migration to post-quantum cryptography (critical systems first, broader migration by H1 2027). They say the flaws don't affect NIST's post-quantum standards and aren't an immediate public threat, and they're keeping discovery details restricted.",
+      "whyItMatters": "Not directly about voice tutoring, but it signals both labs are now routinely pre-testing unreleased frontier models for high-stakes capabilities before release — worth tracking since those same unreleased models (and any safety-driven release delays) are what eventually power Romain's underlying LLM.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic",
+      "tags": ["anthropic", "openai", "security", "cryptography"]
+    }
+  ]
+}

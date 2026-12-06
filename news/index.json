@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-05T06:05:56Z",
+  "generatedAt": "2026-12-06T06:05:58Z",
   "digests": [
+    {
+      "date": "2026-12-06",
+      "title": "Quiet day: WebFetch network allowlist still blocks nearly all sources (day 11)",
+      "itemCount": 1,
+      "categories": [
+        "general"
+      ],
+      "highlights": [
+        "Anthropic and OpenAI issue joint statement on cryptographic weaknesses found in model testing"
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "Quiet day: WebFetch still blocked, no verified past-24h Tier-1 news (day 10)",
