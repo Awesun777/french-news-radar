@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-06T06:05:58Z",
+  "generatedAt": "2026-12-07T06:05:58Z",
   "digests": [
+    {
+      "date": "2026-12-07",
+      "title": "Quiet day: no verified past-24h Tier-1 news; network allowlist still blocks nearly all sources (day 12)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-06",
       "title": "Quiet day: WebFetch network allowlist still blocks nearly all sources (day 11)",
