@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-08T06:06:03Z",
+  "generatedAt": "2026-12-09T06:05:57Z",
   "digests": [
+    {
+      "date": "2026-12-09",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; env-fix needs owner approval (day 14)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-08",
       "title": "Quiet day: WebFetch verification still blocked; env-fix proposal needs owner approval (day 13)",
