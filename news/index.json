@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-09T06:05:57Z",
+  "generatedAt": "2026-12-10T06:05:55Z",
   "digests": [
+    {
+      "date": "2026-12-10",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; owner approval needed (day 15)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-09",
       "title": "Quiet day: network allowlist still blocks nearly all sources; env-fix needs owner approval (day 14)",
