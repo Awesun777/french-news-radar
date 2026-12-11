@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "anthropic-risk-report-updates-dec2026",
+      "category": "general",
+      "title": "Anthropic revises its August Risk Report: misalignment risk 'low but higher', AI R&D risk now 'uncertain'",
+      "summary": "Anthropic updated two risk assessments from its August 2026 Risk Report. It now rates catastrophic misalignment risk as low but elevated, mainly because its newest, more capable model is harder to evaluate with confidence. It also moved automated AI R&D risk from low to uncertain, citing security gaps, and says it has responded by delaying some pretraining and tightening model-weight security.",
+      "whyItMatters": "Not a voice/French-tutor item directly, but it signals labs are getting more cautious about releasing their most capable models quickly — worth tracking since the underlying LLM powering Romain eventually depends on how fast and how openly frontier models ship.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "tags": ["anthropic", "safety", "alignment", "general"]
+    }
+  ]
+}
