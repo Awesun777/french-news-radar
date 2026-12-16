@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "anthropic-disrupts-russia-recruitment-claude",
+      "category": "general",
+      "title": "Anthropic disrupts a Claude-powered recruitment operation for Russia's war in Ukraine",
+      "summary": "Anthropic says a Moscow-based front company (tracked as GTG-23003, at least 52 people) used Claude as a 'back office' to run a fake-job recruitment scheme (app: OneClickVisa) that lured foreign nationals into Russian military service, building CRM tooling, recruiter scripts, travel logistics, and payroll with Claude's help. Claude refused some requests, like falsifying bank statements; Anthropic banned the accounts and published indicators of compromise.",
+      "whyItMatters": "Not voice-tutor-specific, but a reminder that any LLM backend (including whatever powers Romain) needs real misuse-detection, not just content filters, before it's trusted with agentic, multi-step tasks.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "Anthropic",
+      "image": "https://assets.claude.com/a8a4a9c0f511950f85d7929afb4687c35a04555b.webp?w=2560&q=70&fm=webp&fit=max",
+      "tags": ["anthropic", "security", "misuse", "general"]
+    },
+    {
+      "id": "anthropic-policy-principles-embedded-evaluators",
+      "category": "general",
+      "title": "Anthropic proposes policy principles for embedding independent AI safety evaluators",
+      "summary": "Anthropic published seven principles it wants future laws to follow for placing independent verification organizations (IVOs) inside frontier AI developers, with access comparable to internal safety staff, protections for sensitive data, and a mandate for public, evidence-based reporting. Anthropic says it has already embedded a team from METR and is urging policymakers to legislate this in 2027.",
+      "whyItMatters": "Signals frontier labs expect more external scrutiny before shipping capable models — worth tracking since it could affect release timing/openness of whatever LLM ends up powering Romain.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "Anthropic",
+      "image": "https://assets.claude.com/4d62f2645e62fe0d88504a434efb92c70e65a42b.jpg?w=2560&q=70&fm=webp&fit=max",
+      "tags": ["anthropic", "policy", "safety", "general"]
+    }
+  ]
+}

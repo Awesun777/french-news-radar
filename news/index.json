@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-15T06:08:17Z",
+  "generatedAt": "2026-12-16T06:05:49Z",
   "digests": [
+    {
+      "date": "2026-12-16",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; owner approval needed (day 21)",
+      "itemCount": 2,
+      "categories": [
+        "general"
+      ],
+      "highlights": [
+        "Anthropic disrupts a Claude-powered recruitment operation for Russia's war in Ukraine",
+        "Anthropic proposes policy principles for embedding independent AI safety evaluators"
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "Quiet day: network allowlist still blocks nearly all sources; owner approval needed (day 20)",
