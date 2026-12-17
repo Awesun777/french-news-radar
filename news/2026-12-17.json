@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "anthropic-arm-model-hardware-standard",
+      "category": "general",
+      "title": "Anthropic and Arm expand the Model Hardware Standard to robots and device fleets",
+      "summary": "Anthropic, Arm, and HHMI Janelia Research Campus have spent about a year extending the Model Hardware Standard (MHS) — a spec that lets AI agents safely operate physical devices through one interface — from single sensors to large networked robot fleets. Infineon, NXP, Universal Robots, AWS Strands Agents, and Oracle are now building on it, and the partners plan to open-source the standard.",
+      "whyItMatters": "Not voice/French-specific, but it shows agentic frameworks extending from chat into real-world device control — worth a glance if Romain/Anna ever need to trigger hardware (smart speakers, sensors) rather than just talk.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "tags": ["anthropic", "agents", "hardware", "general"]
+    }
+  ]
+}
