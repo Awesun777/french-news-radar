@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "claude-conjectures-biology-grants",
+      "category": "general",
+      "title": "Anthropic launches Claude Conjectures: an open catalog of AI-found biology leads, backed by up to $100M in grants",
+      "summary": "Anthropic's molecular biology team ran teams of Claude agents over public genomics and protein-structure data for two months, producing several hundred candidate biological discoveries (\"conjectures\") — claims with strong evidence but no experimental confirmation yet. A linked grant program offers academic and nonprofit researchers $120K cash plus $100K in Claude credits per accepted project to test them experimentally.",
+      "whyItMatters": "Not voice- or French-specific, but the pipeline design is reusable: specialist agents generate leads, then separate critique/grading agents vet novelty and importance before a human signs off — a pattern worth stealing for a tutor's lesson-planning agent checked by a QA agent before Romain/Anna use its output.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "tags": ["anthropic", "agents", "research", "general"]
+    }
+  ]
+}

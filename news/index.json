@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T06:06:01Z",
+  "generatedAt": "2026-12-18T06:05:51Z",
   "digests": [
+    {
+      "date": "2026-12-18",
+      "title": "Quiet day: Claude Conjectures; network allowlist still blocks nearly all sources (day 23)",
+      "itemCount": 1,
+      "categories": [
+        "general"
+      ],
+      "highlights": [
+        "Anthropic launches Claude Conjectures: an open catalog of AI-found biology leads, backed by up to $100M in grants"
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "Quiet day: network allowlist still blocks nearly all sources; owner approval needed (day 22)",
