@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-18T06:05:51Z",
+  "generatedAt": "2026-12-19T06:05:51Z",
   "digests": [
+    {
+      "date": "2026-12-19",
+      "title": "Quiet day: Anthropic curbs Claude's AI-research help; network allowlist still blocks nearly all sources (day 24)",
+      "itemCount": 1,
+      "categories": [
+        "general"
+      ],
+      "highlights": [
+        "Anthropic restricts Claude's help with LLM pretraining research, starting with the next Opus model"
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Quiet day: Claude Conjectures; network allowlist still blocks nearly all sources (day 23)",

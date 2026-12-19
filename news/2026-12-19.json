@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "anthropic-restricts-llm-research-safeguards",
+      "category": "general",
+      "title": "Anthropic restricts Claude's help with LLM pretraining research, starting with the next Opus model",
+      "summary": "Anthropic is blocking Claude from assisting with LLM pretraining research and changing how its publicly released models are trained so they improve more slowly at AI research itself, starting with the next Opus model. The company says AI-discovered 'compute multiplier' efficiency gains spread fast once shared, could outpace human oversight, and could help rivals (including Chinese labs) catch up; blocked requests fall back to an earlier Claude model, and defensive security work (bug audits, cipher upgrades) is explicitly carved out.",
+      "whyItMatters": "A reminder for anyone betting Romain/Anna's quality on steadily cheaper, more capable frontier models: the lab behind Claude is now deliberately throttling its own capability growth in one research area, so don't assume next-gen model gains always arrive faster and cheaper on schedule.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "tags": [
+        "anthropic",
+        "policy",
+        "safety",
+        "general"
+      ]
+    }
+  ]
+}
