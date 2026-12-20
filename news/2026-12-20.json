@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "google-gemini-live-duplex-1",
+      "category": "models",
+      "title": "Google ships Gemini Live Duplex 1, its first full-duplex voice model",
+      "summary": "Google released two real-time conversational models on Dec 16: Gemini Live 1, rolling out in the Gemini app with 70+ languages and 2,000+ voices, and Gemini Live Duplex 1, Google's first full-duplex model, able to see, listen, and talk at the same time without turn-taking. Google says Duplex 1 tops the Artificial Analysis Speech-to-Speech Index and scores 88.4% on its own Full-Duplex-Bench v1.5; for now it's limited to Google AI Studio and the API, and is primarily optimized for English.",
+      "whyItMatters": "True full-duplex (no turn-taking, can interrupt and be interrupted) is exactly the gap between today's half-duplex Realtime API flow and a natural conversation partner — worth a side-by-side against Romain's OpenAI Realtime pipeline once it moves past English-only.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google Blog",
+      "tags": ["voice", "realtime", "full-duplex", "benchmark"]
+    },
+    {
+      "id": "meta-muse-realtime-voice-api",
+      "category": "models",
+      "title": "Meta opens Muse Realtime Voice to developers at $0.02/minute",
+      "summary": "Meta's speech-to-speech model Muse Realtime Voice is now available to developers via the Meta Model API, plus partners LiveKit and Pipecat, at $0.02/minute (reasoning cost billed separately). It ships 200+ prepackaged voices and can hand complex reasoning off to a Meta Muse LLM or a developer's own agent, the same split pattern as OpenAI's GPT-Live. It scored 87 on the Artificial Analysis Speech-to-Speech Index, just behind Gemini Live Duplex 1's 91.",
+      "whyItMatters": "A cheap, LiveKit/Pipecat-compatible speech-to-speech model is a direct cost and latency comparison point for Romain's realtime stack, especially if Muse's French coverage turns out solid at launch.",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "source": "Meta AI Research",
+      "tags": ["voice", "realtime", "pricing", "api"]
+    },
+    {
+      "id": "mistral-5-nano-flash",
+      "category": "models",
+      "title": "Mistral launches Mistral 5 Nano and Flash, open-weight MoE models built with Nvidia",
+      "summary": "Mistral released two open-weight preview models co-developed with Nvidia through the Nemotron Coalition: Mistral 5 Flash (422B params, 24B active) and Mistral 5 Nano (95B params, 6.7B active), both mixture-of-experts with a 1M-token context window and text+image input. Flash scores 40.4 on the Artificial Analysis Intelligence Index, close to DeepSeek V4.1 Flash's 40.6; pricing is $0.21/$0.60 per million input/output tokens for Flash and $0.105/$0.30 for Nano, under a modified MIT license.",
+      "whyItMatters": "A cheap, large-context open-weight model is a plausible backing LLM for lesson-planning or RAG-based tutoring logic behind Romain/Anna, where a hosted frontier model's per-token cost adds up fast at scale.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "tags": ["llm", "open-weight", "pricing", "moe"]
+    },
+    {
+      "id": "elevenlabs-voice-design-v4",
+      "category": "models",
+      "title": "ElevenLabs releases Voice Design v4 with sharper regional accents",
+      "summary": "ElevenLabs shipped Voice Design v4, which generates a custom voice from a text description, built on the Eleven v4 model. It produces more distinct-sounding voices and captures regional accents with more nuance than v3, plus a studio-quality remix mode that can clean up background noise or shift an existing voice's accent or perceived age. ElevenLabs reports blind listening tests (2,646 comparisons across 7 languages) favored v4 over v3, Inworld, and Qwen3-TTS.",
+      "whyItMatters": "Better-differentiated, accent-aware voice generation is directly useful for giving Anna a more distinct, convincingly French-accented voice identity without resorting to one-off voice cloning.",
+      "url": "https://elevenlabs.io/blog/voice-design-v4",
+      "source": "ElevenLabs",
+      "tags": ["voice", "tts", "accents", "french"]
+    }
+  ]
+}

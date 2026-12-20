@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-19T06:05:51Z",
+  "generatedAt": "2026-12-20T06:10:14Z",
   "digests": [
+    {
+      "date": "2026-12-20",
+      "title": "Full-duplex voice models arrive",
+      "itemCount": 4,
+      "categories": [
+        "models"
+      ],
+      "highlights": [
+        "Google ships Gemini Live Duplex 1, its first full-duplex voice model",
+        "Meta opens Muse Realtime Voice to developers at $0.02/minute",
+        "Mistral launches Mistral 5 Nano and Flash, open-weight MoE models built with Nvidia"
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "Quiet day: Anthropic curbs Claude's AI-research help; network allowlist still blocks nearly all sources (day 24)",
