@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "anthropic-claude-opus-5-6-sonnet-5-6",
+      "category": "models",
+      "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21. Opus 5.6 improves vision and spatial reasoning, front-end web work, reading dense charts/documents, and 3D modeling; Sonnet 5.6 is a bigger step up and is now the default model on Claude's free plan. Both ship inside Claude Duet and support a new Claude 3D Builds artifact type. Pricing is unchanged: $4/$20 per million input/output tokens for Opus, $2/$10 for Sonnet.",
+      "whyItMatters": "If either Romain or Anna leans on a Claude model behind the scenes for lesson planning, grading, or RAG-based tutoring logic, Sonnet 5.6's claimed reliability gains at unchanged pricing are a free upgrade worth testing.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "tags": ["llm", "anthropic", "pricing", "release"]
+    },
+    {
+      "id": "anthropic-speed-limit-pilot-results",
+      "category": "general",
+      "title": "Anthropic's 14-day AI-research 'speed limit' pilot cut assistance use to 0.3%",
+      "summary": "Following its Dec 19 policy restricting Claude's help with AI capabilities/pretraining research, Anthropic shared results from a 14-day pilot: its new frontier model used paused-category assistance only about 0.3% of the time, versus roughly 12% for its predecessor over the same early window. Anthropic is publishing a redacted version of the internal policy and discussing gray areas and violations it found.",
+      "whyItMatters": "Confirms the pretraining-research throttle announced two days ago is being actively enforced, not just announced — another reason not to assume steadily faster or cheaper frontier-model gains for a Claude-backed tutor.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "image": "https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg?w=2560&q=70&fm=webp&fit=max",
+      "tags": ["anthropic", "policy", "safety", "general"]
+    }
+  ]
+}
