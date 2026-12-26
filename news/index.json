@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-25T06:05:54Z",
+  "generatedAt": "2026-12-26T06:05:59Z",
   "digests": [
+    {
+      "date": "2026-12-26",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; no verified past-24h Tier-1 news (day 27)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-25",
       "title": "Quiet day: network allowlist still blocks nearly all sources; env-fix proposal now refused outright (day 26)",
