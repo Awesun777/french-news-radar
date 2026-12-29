@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-28T06:05:54Z",
+  "generatedAt": "2026-12-29T06:08:16Z",
   "digests": [
+    {
+      "date": "2026-12-29",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; env-fix proposal refused, no human present to approve (day 29)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-28",
       "title": "Quiet holiday lull: WebSearch works again but no verified past-24h Tier-1 news",
