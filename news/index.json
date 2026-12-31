@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-30T06:05:55Z",
+  "generatedAt": "2026-12-31T06:06:05Z",
   "digests": [
+    {
+      "date": "2026-12-31",
+      "title": "Quiet day: network allowlist still blocks nearly all sources; WebSearch found no genuine past-24h news either (day 31)",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2026-12-30",
       "title": "Quiet day: network allowlist still blocks nearly all sources; only anthropic.com reachable (day 30)",
