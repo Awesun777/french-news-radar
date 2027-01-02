@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2027-01-01T06:05:55Z",
+  "generatedAt": "2027-01-02T06:05:51Z",
   "digests": [
+    {
+      "date": "2027-01-02",
+      "title": "Quiet day: extensive Tier-1 search (models, French apps/tests, voice/avatar, inspiration) found nothing genuinely from the past 24h; search index still lags real-time",
+      "itemCount": 0,
+      "categories": [],
+      "highlights": []
+    },
     {
       "date": "2027-01-01",
       "title": "Quiet day: network allowlist still blocks nearly all sources; only anthropic.com reachable, nothing new since Dec 21 (day 32)",
